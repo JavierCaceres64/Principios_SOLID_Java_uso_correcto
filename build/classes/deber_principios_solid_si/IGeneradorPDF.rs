@@ -1,0 +1,5 @@
+deber_principios_solid_si.PublicadorDashboard
+deber_principios_solid_si.GeneradorExcel
+deber_principios_solid_si.IGeneradorPDF
+deber_principios_solid_si.EnviadorReporte
+deber_principios_solid_si.ArchivorCloud

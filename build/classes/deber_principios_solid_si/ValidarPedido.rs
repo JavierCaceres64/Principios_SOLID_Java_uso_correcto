@@ -1,0 +1,2 @@
+deber_principios_solid_si.ValidarPedido
+deber_principios_solid_si.CalculadorPedido

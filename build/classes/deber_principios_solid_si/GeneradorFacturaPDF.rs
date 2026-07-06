@@ -1,0 +1,2 @@
+deber_principios_solid_si.GeneradorFacturaPDF
+deber_principios_solid_si.GeneradorReporteExcel
